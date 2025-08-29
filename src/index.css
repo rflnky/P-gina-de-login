@@ -1,1 +1,16 @@
+/* 1) imports externos primeiro */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* 2) Tailwind */
 @import "tailwindcss";
+
+/* 3) Tokens do tema (v4) */
+@theme {
+  --color-passa-lilas:  #7c3aed;  /* lilás roxo vibrante */
+  --color-passa-verde:  #16a34a;  /* verde folha */
+  --color-passa-escuro: #1e1b4b;  /* roxo-escuro elegante */
+  --color-passa-claro:  #f3f4f6;  /* cinza claro de fundo */
+
+  /* usa Poppins como font-sans */
+  --font-sans: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}

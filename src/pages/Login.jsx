@@ -12,9 +12,9 @@ export default function Login() {
   }
 
   return (
-    <div className="w-screen h-screen flex items-center justify-center bg-gradient-to-br from-passa-lilas to-passa-verde">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-passa-lilas to-passa-verde">
       <div className="bg-white/90 backdrop-blur-sm p-8 rounded-2xl shadow-xl w-full max-w-md">
-        <h1 className="text-3xl font-bold mb-6 text-center text-passa-lilas font-passa">
+        <h1 className="text-3xl font-bold mb-6 text-center text-passa-lilas font-sans">
           Passa a Bola ⚽ Login Page
         </h1>
 
@@ -37,13 +37,13 @@ export default function Login() {
           />
           <button
             type="submit"
-            className="block w-full bg-passa-verde text-white py-3 rounded-lg font-semibold shadow-md hover:bg-green-700 hover:scale-[1.02] transition"
+            className="block w-full bg-passa-verde text-white py-3 rounded-lg font-semibold shadow-md hover:brightness-110 hover:scale-[1.02] transition"
           >
             Entrar
           </button>
         </form>
 
-        <p className="text-sm text-center mt-4 font-passa">
+        <p className="text-sm text-center mt-4 font-sans">
           Não tem conta?{" "}
           <Link to="/register" className="text-passa-lilas hover:underline">
             Cadastre-se
